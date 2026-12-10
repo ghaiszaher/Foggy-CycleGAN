@@ -28,6 +28,17 @@ A Jupyter Notebook file <a href="https://github.com/ghaiszaher/Foggy-CycleGAN/bl
 ## Code
 The full source code is available under GPL-3.0 License in my Github repository <a href="https://github.com/ghaiszaher/Foggy-CycleGAN" target="_blank">ghaiszaher/Foggy-CycleGAN</a>
 
+## Local setup
+
+Use Python 3.11.5 through 3.13 with Poetry 2. The repository uses Python 3.12 by default. The Python minimum comes from the patched Pillow, filelock, and Soup Sieve releases. On macOS, the version of h5py required by TensorFlow needs a source build with Python 3.14.
+
+```sh
+poetry sync
+poetry run jupyter notebook
+```
+
+Install the Graphviz system package to render the model diagrams in the training notebook. Run the CPU smoke tests with `poetry run python -m unittest discover -s tests`.
+
 ## Notebook <a href="https://colab.research.google.com/github/ghaiszaher/Foggy-CycleGAN/blob/master/Foggy_CycleGAN.ipynb" target="_blank"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"/></a>
 A Jupyter Notebook file <a href="./Foggy_CycleGAN.ipynb" target="_blank">Foggy_CycleGAN.ipynb</a> is available in the repository.
 
